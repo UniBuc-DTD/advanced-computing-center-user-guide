@@ -92,6 +92,8 @@ On the HPC nodes, only system administrators have `sudo` rights (root access). R
 
     For example, to install `uv` run `curl -LsSf https://astral.sh/uv/install.sh | sh` then logout and log back in. You can then install the desired version of Python using `uv python install <version>` and proceed to create projects or install PyPI packages globally.
 
+- For [**R**](https://www.r-project.org/), you can activate a specific version of the standard R implementation by using `module add tools/r/<version>`. If you need a version which we do not provide, contact us or install it through Anaconda (see the [`r-base`](https://anaconda.org/channels/conda-forge/packages/r-base/overview) package on `conda-forge`).
+
 - For [**Julia**](https://julialang.org/), use [`juliaup`](https://julialang.org/install/) to manage your Julia install, environments and packages.
 
 - For **C/C++/Fortran**, activate a specific version of the GCC suite by using `module add tools/gcc/<version>`, install and use [Spack](https://spack.io/) or [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main) to install the compilers and the required libraries.
