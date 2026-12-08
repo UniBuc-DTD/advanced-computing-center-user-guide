@@ -20,6 +20,16 @@ While your job runs, you can check its status and resource utilisation by runnin
 
 To access the web UI, navigate to <https://hpc-ctrl01.acc-ub.local> (your browser will likely warn you about untrusted certificates; accept them or skip the warning), then log in with your ACC user credentials. You'll be able to check the system's status, load, job queue and job details.
 
+### Launching jobs through Open OnDemand
+
+All users with access to the HPC system can connect to our [Open OnDemand instance](https://ood.acc.unibuc.ro/) using their ACC-UB user accounts. The [Job Composer](https://ood.acc.unibuc.ro/pun/sys/myjobs) app allows you to create and launch Slurm jobs from the web interface. The Jupyter and RStudio apps (available from the dashboard) are pre-configured templates for launching these popular development environments on the HPC nodes.
+
+### Sending notification e-mails
+
+Slurm is able to send automatic notification e-mails when an event happens for a job (e.g. when it starts running, after it finishes, when it fails etc). We've also installed the [Slurm-Mail](https://github.com/neilmunday/slurm-mail) plugin, which improves the standard notification e-mail templates.
+
+Configure the [`--mail-type`](https://slurm.schedmd.com/sbatch.html#OPT_mail-type) and [`--mail-user`](https://slurm.schedmd.com/sbatch.html#OPT_mail-user) flags for your job when launching it through `sbatch` (or add them as `#SBATCH` comments) and you'll be able to receive notifications when something happens.
+
 ### Using `mpi4py` (MPI for Python)
 
 If you use [the Python bindings for MPI](https://mpi4py.readthedocs.io/en/stable/), you should use them together with an MPI implementation available as a module on the HPC system (i.e. OpenMPI or MPICH). To use this installation, activate the corresponding modules: `module add mpi/openmpi` or `module add mpi/mpich`.
