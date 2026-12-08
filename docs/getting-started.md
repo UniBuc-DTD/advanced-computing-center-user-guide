@@ -18,6 +18,10 @@ The nodes are connected to a [shared storage](storage.md) and to a high-bandwidt
 
 We also offer a few services, hosted or backed by the ACC:
 
+- Open-weight **large language model** (LLM) hosted on a small cluster of NVIDIA [DGX Sparks](https://www.nvidia.com/en-us/products/workstations/dgx-spark/). We provide an [Open WebUI](https://docs.openwebui.com/)-based [**chat interface**](https://chat.llm.acc.unibuc.ro/) and a [LiteLLM](https://www.litellm.ai/)-based [**API gateway**](https://api.llm.acc.unibuc.ro/) (with OpenAI API-compatible endpoints). Please contact us if you want to access these models; the currently allocated compute resources are limited, hence we cannot satisfy all requests.
+
+- An [**Open OnDemand**](https://ood.acc.unibuc.ro/) instance, providing a web-based interface to the HPC cluster, including file browser, Slurm job interface and forms for launching [JupyterLab](https://jupyter.org/) or [RStudio](https://docs.posit.co/ide/user/?ref=rstudio-legacy). You can log into it using your ACC user account (see below).
+
 - A [**data repository**](https://data.unibuc.ro/) ([CKAN](https://ckan.org/) instance), intended to be used as a data archive for the UB community's research output.
 
 - A [**JupyterHub** instance](https://jupyter.unibuc.ro) for running Jupyter notebooks on the ACC infrastructure (runs on the HCI, therefore it lacks GPU support). Authentication is done through the institutional Microsoft 365 account.
