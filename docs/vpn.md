@@ -2,8 +2,6 @@
 
 This page describes how to access the ACC's resources through a [_virtual private network_](https://en.wikipedia.org/wiki/Virtual_private_network) (VPN). We use [NetBird](https://netbird.io/) for managing the connections and keys, which relies on [WireGuard](https://www.wireguard.com/) for encrypting the network traffic. [Keycloak](https://www.keycloak.org/) (`sso.acc.unibuc.ro`) is used to provide OIDC-based single sign-on, based on our [FreeIPA](https://www.freeipa.org/) account database. This solution is [open source](https://github.com/netbirdio/netbird), cross-platform (supports Windows, MacOS, Linux, Android and iOS), [secure](https://www.wireguard.com/protocol/) and [highly performant](https://www.wireguard.com/performance/).
 
-We used to rely on Fortinet's proprietary IPsec-based VPN before, but it had too many limitations. The old instructions for configuring the FortiClient VPN are available [here](forti-vpn.md). We cannot guarantee the former VPN solution will still be available for long.
-
 ## Setup guide
 
 1. Go to [https://vpn.acc.unibuc.ro](https://vpn.acc.unibuc.ro/) and choose _Continue with Keycloak_.
